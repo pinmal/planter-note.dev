@@ -180,7 +180,7 @@ export const articles: Article[] = [
   {
     slug: 'ichigo-sodatekata',
     cardTitle: 'イチゴのプランター栽培——秋に植えて翌春47粒収穫した記録',
-    desc: '春植えで3粒しか取れなかった最初の年。秋植えと花芽管理を知った翌年に47粒収穫できた理由を記録する。',
+    desc: '春植えで3粒しか取れなかった最初の年。秋植えと花芽管理を知った翌春に47粒収穫できた理由を記録する。',
     emoji: '🍓',
     tag: 'プランター',
     categories: ['planter', 'fertilizer'],
