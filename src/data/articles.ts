@@ -81,7 +81,7 @@ export const articles: Article[] = [
   {
     slug: 'nasu-sodatekata',
     cardTitle: 'なすの実がつかない原因——週次追肥記録で解決した方法',
-    desc: '収穫が止まるたびに失敗ノートを開くと「追肥を飛ばした週」がある。週次追肥の習慣を作ってから1株68個収穫できた。',
+    desc: '収穫が止まるたびに失敗ノートを開くと「追肥を飛ばした週」がある。週次追肥の習慣を作ってから1株50個収穫できた。',
     emoji: '🍆',
     tag: '夏野菜',
     categories: ['summer-vege', 'fertilizer'],
