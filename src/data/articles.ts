@@ -89,7 +89,7 @@ export const articles: Article[] = [
   },
   {
     slug: 'kyuuri-sodatekata',
-    cardTitle: '摘芯を知ってからきゅうりの収穫が19本→83本になった',
+    cardTitle: '摘芯を知ってからきゅうりの収穫が大きく増えた',
     desc: 'きゅうりは親蔓を伸ばし続けても実がつかない。5節摘芯で子蔓を増やす管理を覚えてから年間収穫数が4倍を超えた記録。',
     emoji: '🥒',
     tag: '夏野菜',
